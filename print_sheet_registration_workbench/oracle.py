@@ -1,3 +1,3 @@
-"""Planned for SR-04. Check exact registration independently."""
+"""Define exact marks, affine fits and paired oracle. Planned work for SR-01 (#2)."""
 
-TICKET = "SR-04"
+TICKET = "SR-01"
