@@ -1,3 +1,3 @@
-"""Planned for SR-02. Generate admissible exact affine transforms."""
+"""Define exact marks, affine fits and paired oracle. Planned work for SR-01 (#2)."""
 
-TICKET = "SR-02"
+TICKET = "SR-01"

@@ -1,3 +1,3 @@
-"""Planned for SR-03. Score inliers and prove the selected hypothesis."""
+"""Score pairings and resolve ties exactly. Planned work for SR-02 (#3)."""
 
-TICKET = "SR-03"
+TICKET = "SR-02"

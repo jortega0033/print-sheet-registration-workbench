@@ -1,3 +1,3 @@
-"""Planned for SR-05. Build the sheet marks and alignment comparison."""
+"""Build the offline overlay, save and export. Planned work for SR-06 (#7)."""
 
-TICKET = "SR-05"
+TICKET = "SR-06"
